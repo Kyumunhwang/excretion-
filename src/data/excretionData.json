@@ -1,0 +1,990 @@
+{
+  "curriculumMeta": {
+    "standardCode": "[9과11-04]",
+    "subjectKo": "중학교 2학년 과학",
+    "unitKo": "V. 동물과 에너지 - 호흡과 배설",
+    "targetGradeKo": "중학교 2학년",
+    "achievementStandardKo": "배설계의 구조와 기능을 알고, 노폐물이 배설되는 과정을 설명할 수 있다."
+  },
+  "substances": [
+    {
+      "id": "rbc",
+      "nameKo": "적혈구",
+      "nameEn": "Red Blood Cell",
+      "shape": "disc",
+      "shapeKo": "붉은 원반",
+      "color": "#E11D48",
+      "relativeSize": 100,
+      "glomerularPoreLimit": 25,
+      "canFilterNormal": false,
+      "reabsorptionNormal": 0,
+      "secreted": false,
+      "categoryKo": "혈구 (세포 성분)",
+      "filtrationNote": "크기가 매우 커서(상대 크기 100) 사구체 모세혈관의 미세한 틈새를 통과하지 못하고 혈관에 남습니다.",
+      "reabsorptionNote": "여과되지 않았으므로 세뇨관에 존재하지 않으며 재흡수 과정이 일어나지 않습니다.",
+      "secretionNote": "혈관 밖으로 이동하지 않고 콩팥정맥을 통해 그대로 순환계로 돌아갑니다.",
+      "presetNotes": {
+        "normal": "사구체를 통과하지 못해 모세혈관에 그대로 남아 콩팥정맥으로 이동합니다.",
+        "diabetes": "사구체 손상이 아니므로 적혈구는 정상과 동일하게 혈관에 남습니다.",
+        "proteinuria": "경미한 사구체 장벽 손상에서는 단백질만 빠져나가고 적혈구는 혈관에 남습니다."
+      },
+      "teacherTip": "학생들에게 '혈구도 물과 함께 소변으로 나가 버리면 어떻게 될까요?'라고 발문하여 크기 차이로 혈구가 걸러지지 않는 원리를 이끌어 내세요."
+    },
+    {
+      "id": "protein",
+      "nameKo": "단백질",
+      "nameEn": "Plasma Protein",
+      "shape": "polygon",
+      "shapeKo": "큰 보라색 다각형",
+      "color": "#7C3AED",
+      "relativeSize": 65,
+      "glomerularPoreLimit": 25,
+      "canFilterNormal": false,
+      "reabsorptionNormal": 0,
+      "secreted": false,
+      "categoryKo": "거대 분자 (혈장 단백질)",
+      "filtrationNote": "분자 크기가 커서(상대 크기 65) 정상적인 사구체 모세혈관 틈새를 통과하지 못해 여과되지 않습니다.",
+      "reabsorptionNote": "여과되지 않아 원뇨에 없으므로 재흡수되지 않습니다. (포도당과 구별되는 핵심 포인트)",
+      "secretionNote": "분비되지 않고 혈액을 따라 콩팥정맥으로 이동합니다.",
+      "presetNotes": {
+        "normal": "크기가 커서 여과되지 않으므로 혈장(7.5 g/100mL)에는 있지만 원뇨(0)와 오줌(0)에는 없습니다.",
+        "diabetes": "사구체 여과막은 정상이므로 단백질은 여과되지 않아 원뇨와 오줌 모두 0 g/100mL입니다.",
+        "proteinuria": "사구체 모세혈관 벽이 손상되어 틈새가 넓어지면 단백질이 보먼주머니로 여과되어 오줌에서 검출(단백뇨)됩니다."
+      },
+      "teacherTip": "'포도당과 단백질 모두 정상인의 오줌에서 0인데, 그 이유는 같을까요?'라고 질문하여 [단백질=여과 안 됨 / 포도당=여과 후 100% 재흡수]의 차이를 꼭 비교하세요."
+    },
+    {
+      "id": "glucose",
+      "nameKo": "포도당",
+      "nameEn": "Glucose",
+      "shape": "hexagon",
+      "shapeKo": "주황색 육각형",
+      "color": "#F59E0B",
+      "relativeSize": 18,
+      "glomerularPoreLimit": 25,
+      "canFilterNormal": true,
+      "reabsorptionNormal": 100,
+      "secreted": false,
+      "categoryKo": "필수 영양소",
+      "filtrationNote": "분자 크기가 작아(상대 크기 18) 물, 요소 등과 함께 사구체에서 보먼주머니로 여과됩니다.",
+      "reabsorptionNote": "우리 몸에 꼭 필요한 에너지원이므로 세뇨관을 지날 때 모세혈관으로 100% 재흡수됩니다.",
+      "secretionNote": "분비되지 않습니다.",
+      "presetNotes": {
+        "normal": "혈장(0.1)에서 원뇨(0.1)로 여과된 뒤 세뇨관에서 100% 재흡수되어 오줌에서는 0 g/100mL입니다.",
+        "diabetes": "혈장 농도(0.25)가 너무 높아 세뇨관의 재흡수 한계를 초과하므로, 다 흡수되지 못한 포도당이 오줌(0.8)으로 나옵니다.",
+        "proteinuria": "사구체만 손상되었으므로 여과된 포도당(0.1)은 세뇨관에서 정상적으로 100% 재흡수되어 오줌에는 0입니다."
+      },
+      "teacherTip": "원뇨(B)의 포도당 농도(0.1)와 오줌(C)의 농도(0)를 짚어주며 '분명히 보먼주머니까지는 통과했는데 왜 오줌에서 사라졌을까?'라고 질문하세요."
+    },
+    {
+      "id": "amino_acid",
+      "nameKo": "아미노산",
+      "nameEn": "Amino Acid",
+      "shape": "pentagon",
+      "shapeKo": "청록색 오각형",
+      "color": "#06B6D4",
+      "relativeSize": 14,
+      "glomerularPoreLimit": 25,
+      "canFilterNormal": true,
+      "reabsorptionNormal": 100,
+      "secreted": false,
+      "categoryKo": "필수 영양소",
+      "filtrationNote": "분자 크기가 작아(상대 크기 14) 사구체에서 보먼주머니로 여과됩니다.",
+      "reabsorptionNote": "단백질 합성에 필요한 필수 영양소이므로 세뇨관에서 모세혈관으로 100% 재흡수됩니다.",
+      "secretionNote": "분비되지 않습니다.",
+      "presetNotes": {
+        "normal": "혈장(0.05)에서 원뇨(0.05)로 여과된 후 세뇨관에서 100% 재흡수되어 오줌에서는 0 g/100mL입니다.",
+        "diabetes": "정상과 마찬가지로 여과된 뒤 세뇨관에서 100% 재흡수되어 오줌에서는 0 g/100mL입니다.",
+        "proteinuria": "여과된 아미노산은 세뇨관에서 100% 재흡수되므로 오줌에는 검출되지 않습니다."
+      },
+      "teacherTip": "아미노산 역시 포도당과 마찬가지로 크기가 작아 여과되지만 몸에 필요하므로 100% 재흡수됨을 함께 묶어 정리해 주세요."
+    },
+    {
+      "id": "urea",
+      "nameKo": "요소",
+      "nameEn": "Urea",
+      "shape": "triangle",
+      "shapeKo": "노란색 삼각형",
+      "color": "#EAB308",
+      "relativeSize": 10,
+      "glomerularPoreLimit": 25,
+      "canFilterNormal": true,
+      "reabsorptionNormal": 0,
+      "secreted": true,
+      "categoryKo": "질소 노폐물",
+      "filtrationNote": "분자 크기가 작아(상대 크기 10) 사구체에서 보먼주머니로 여과됩니다.",
+      "reabsorptionNote": "몸 밖으로 내보내야 하는 노폐물이므로 정상적으로 재흡수되지 않습니다(0%).",
+      "secretionNote": "사구체에서 미처 여과되지 않고 혈액에 남아 있던 요소가 모세혈관에서 세뇨관으로 추가 분비됩니다.",
+      "presetNotes": {
+        "normal": "혈장(0.03)과 원뇨(0.03)는 같지만, 물이 99% 재흡수되고 요소가 추가 분비되어 오줌에서는 2.0 g/100mL(약 67배)로 농축됩니다.",
+        "diabetes": "여과 및 분비, 물 재흡수에 의한 농축 과정을 거쳐 오줌에서 2.0 g/100mL로 높게 나타납니다.",
+        "proteinuria": "여과 및 추가 분비를 거쳐 오줌에서 2.0 g/100mL로 농축되어 배출됩니다."
+      },
+      "teacherTip": "'콩팥으로 들어오는 혈관(콩팥동맥)과 나가는 혈관(콩팥정맥) 중 어느 쪽에 요소가 더 많을까요?'라는 발문으로 혈액 정화 기능을 확인하세요."
+    },
+    {
+      "id": "salt",
+      "nameKo": "무기염류",
+      "nameEn": "Mineral Salts",
+      "shape": "diamond",
+      "shapeKo": "초록색 다이아몬드",
+      "color": "#10B981",
+      "relativeSize": 6,
+      "glomerularPoreLimit": 25,
+      "canFilterNormal": true,
+      "reabsorptionNormal": 95,
+      "secreted": false,
+      "categoryKo": "무기질 (삼투압 조절)",
+      "filtrationNote": "크기가 매우 작아(상대 크기 6) 사구체에서 보먼주머니로 자유롭게 여과됩니다.",
+      "reabsorptionNote": "체내 농도와 수분 균형 상태에 따라 필요한 만큼(약 95%) 세뇨관에서 모세혈관으로 재흡수되고, 남는 양은 오줌으로 배출됩니다.",
+      "secretionNote": "일부 이온은 체액 균형 조절을 위해 조절되지만 중등 과정에서는 주로 여과 후 선택적 재흡수로 다룹니다.",
+      "presetNotes": {
+        "normal": "혈장(0.9)과 원뇨(0.9)의 농도는 같고, 물 재흡수에 따른 농축 효과로 오줌에서는 1.5 g/100mL로 나타납니다.",
+        "diabetes": "체액 균형에 따라 대부분 재흡수되고 남는 무기염류가 오줌(1.5)으로 배출됩니다.",
+        "proteinuria": "여과 후 필요한 만큼 재흡수되어 오줌에서는 1.5 g/100mL로 나타납니다."
+      },
+      "teacherTip": "짠 음식을 많이 먹었을 때 오줌 속 무기염류 배출량이 늘어나는 이유와 연결 지어 '필요한 만큼 재흡수' 개념을 설명하세요."
+    },
+    {
+      "id": "water",
+      "nameKo": "물",
+      "nameEn": "Water",
+      "shape": "droplet",
+      "shapeKo": "파란색 물방울",
+      "color": "#3B82F6",
+      "relativeSize": 4,
+      "glomerularPoreLimit": 25,
+      "canFilterNormal": true,
+      "reabsorptionNormal": 99,
+      "secreted": false,
+      "categoryKo": "용매 (체액의 주성분)",
+      "filtrationNote": "분자 크기가 가장 작아(상대 크기 4) 사구체에서 보먼주머니로 대량 여과됩니다.",
+      "reabsorptionNote": "여과된 물의 약 99%가 세뇨관과 집합관에서 모세혈관으로 재흡수되어 체내 수분을 보존합니다.",
+      "secretionNote": "분비되지 않습니다.",
+      "presetNotes": {
+        "normal": "여과된 물의 약 99%가 재흡수되어 오줌의 부피를 크게 줄임으로써 요소 농도가 약 67배 진해지게 만듭니다.",
+        "diabetes": "오줌 속 높은 포도당 농도로 인해 물 재흡수가 다소 줄어 소변량이 늘어나고(다뇨), 오줌 수분 비율은 약 95.7 g/100mL가 됩니다.",
+        "proteinuria": "여과된 물의 대부분은 재흡수되며 단백질이 함께 배출되어 오줌 수분 비율은 약 95.3 g/100mL가 됩니다."
+      },
+      "teacherTip": "'하루에 원뇨가 약 180L나 만들어지는데 왜 오줌은 약 1.5L밖에 나오지 않을까요?'라고 질문해 99% 재흡수의 놀라운 효율을 체감하게 하세요."
+    }
+  ],
+  "nutrients": [
+    {
+      "id": "carbohydrate",
+      "nameKo": "탄수화물",
+      "nameEn": "Carbohydrate",
+      "elements": ["C", "H", "O"],
+      "hasNitrogen": false,
+      "color": "#F59E0B",
+      "cellularRespirationEquationKo": "포도당(C, H, O) + 산소(O₂) → 이산화탄소(CO₂) + 물(H₂O) + 에너지",
+      "wasteProducts": ["CO2", "H2O"],
+      "liverConversionRequired": false,
+      "liverConversionSummaryKo": "질소(N)를 포함하지 않으므로 암모니아가 생성되지 않으며, 간에서의 요소 전환 과정이 필요 없습니다.",
+      "finalExcretionSummaryKo": "이산화탄소는 폐(날숨)로, 물은 폐(날숨)·콩팥(오줌)·피부(땀)를 통해 몸 밖으로 나갑니다.",
+      "breakdownSteps": [
+        {
+          "stepNumber": 1,
+          "titleKo": "소화 및 흡수",
+          "descriptionKo": "녹말 등 탄수화물이 포도당으로 분해되어 소장 융털에서 혈액으로 흡수됩니다.",
+          "organKo": "소화계 (입·소장)"
+        },
+        {
+          "stepNumber": 2,
+          "titleKo": "세포 호흡",
+          "descriptionKo": "조직 세포가 혈액에서 받은 포도당(C, H, O)과 산소를 반응시켜 생명 활동에 필요한 에너지를 얻습니다.",
+          "organKo": "온몸의 조직 세포"
+        },
+        {
+          "stepNumber": 3,
+          "titleKo": "노폐물 생성",
+          "descriptionKo": "탄소(C), 수소(H), 산소(O)로만 구성되어 있어 이산화탄소(CO₂)와 물(H₂O)만 생성됩니다.",
+          "organKo": "온몸의 조직 세포"
+        },
+        {
+          "stepNumber": 4,
+          "titleKo": "몸 밖 배출",
+          "descriptionKo": "혈액을 타고 이동한 이산화탄소는 폐에서 날숨으로, 물은 폐(수증기)·콩팥(오줌)·피부(땀)로 배설됩니다.",
+          "organKo": "폐, 콩팥, 피부"
+        }
+      ],
+      "teacherTip": "탄수화물과 지방은 구성 원소가 C, H, O로 같기 때문에 세포 호흡 결과 생기는 노폐물 종류(물, 이산화탄소)도 동일하다는 점을 강조하세요."
+    },
+    {
+      "id": "fat",
+      "nameKo": "지방",
+      "nameEn": "Fat",
+      "elements": ["C", "H", "O"],
+      "hasNitrogen": false,
+      "color": "#EC4899",
+      "cellularRespirationEquationKo": "지방산·모노글리세리드(C, H, O) + 산소(O₂) → 이산화탄소(CO₂) + 물(H₂O) + 에너지",
+      "wasteProducts": ["CO2", "H2O"],
+      "liverConversionRequired": false,
+      "liverConversionSummaryKo": "질소(N)를 포함하지 않아 암모니아가 생기지 않으므로 간에서의 요소 전환 과정이 필요 없습니다.",
+      "finalExcretionSummaryKo": "이산화탄소는 폐(날숨)로, 물은 폐(날숨)·콩팥(오줌)·피부(땀)로 배설됩니다.",
+      "breakdownSteps": [
+        {
+          "stepNumber": 1,
+          "titleKo": "소화 및 흡수",
+          "descriptionKo": "지방이 지방산과 모노글리세리드로 분해되어 소장 융털의 암죽관을 거쳐 혈액으로 이동합니다.",
+          "organKo": "소화계 (소장)"
+        },
+        {
+          "stepNumber": 2,
+          "titleKo": "세포 호흡",
+          "descriptionKo": "조직 세포에서 산소와 결합하여 분해되면서 많은 에너지를 방출합니다.",
+          "organKo": "온몸의 조직 세포"
+        },
+        {
+          "stepNumber": 3,
+          "titleKo": "노폐물 생성",
+          "descriptionKo": "구성 원소가 C, H, O뿐이므로 탄수화물과 동일하게 이산화탄소(CO₂)와 물(H₂O)이 생성됩니다.",
+          "organKo": "온몸의 조직 세포"
+        },
+        {
+          "stepNumber": 4,
+          "titleKo": "몸 밖 배출",
+          "descriptionKo": "이산화탄소는 폐(날숨), 물은 폐·콩팥(오줌)·피부(땀)를 통해 몸 밖으로 내보냅니다.",
+          "organKo": "폐, 콩팥, 피부"
+        }
+      ],
+      "teacherTip": "'체지방이 타서 살이 빠질 때 지방은 어디로 나갈까요?'라고 물으면 학생들이 놀라며 이산화탄소(날숨)와 물(오줌·땀·날숨)로 나간다는 점을 잘 기억합니다."
+    },
+    {
+      "id": "protein",
+      "nameKo": "단백질",
+      "nameEn": "Protein",
+      "elements": ["C", "H", "O", "N"],
+      "hasNitrogen": true,
+      "color": "#7C3AED",
+      "cellularRespirationEquationKo": "아미노산(C, H, O, N) + 산소(O₂) → 이산화탄소(CO₂) + 물(H₂O) + 암모니아(NH₃) + 에너지",
+      "wasteProducts": ["CO2", "H2O", "NH3"],
+      "liverConversionRequired": true,
+      "liverConversionSummaryKo": "단백질의 질소(N) 때문에 독성이 강한 암모니아(NH₃)가 생성되며, 혈액을 타고 간으로 이동해 독성이 약한 요소로 전환됩니다.",
+      "finalExcretionSummaryKo": "이산화탄소는 폐(날숨), 물은 폐·콩팥·피부, 간에서 바뀐 요소는 주로 콩팥(오줌)과 일부 피부(땀)로 배설됩니다.",
+      "breakdownSteps": [
+        {
+          "stepNumber": 1,
+          "titleKo": "소화 및 흡수",
+          "descriptionKo": "단백질이 아미노산으로 분해되어 소장 융털의 모세혈관으로 흡수됩니다.",
+          "organKo": "소화계 (위·소장)"
+        },
+        {
+          "stepNumber": 2,
+          "titleKo": "세포 호흡 및 암모니아 생성",
+          "descriptionKo": "아미노산(C, H, O, N)이 세포 호흡에 쓰이면 CO₂, H₂O 외에 질소(N)를 포함한 독성 물질 암모니아(NH₃)가 생깁니다.",
+          "organKo": "온몸의 조직 세포"
+        },
+        {
+          "stepNumber": 3,
+          "titleKo": "간에서 요소로 전환",
+          "descriptionKo": "독성이 강한 암모니아(NH₃)는 혈액을 타고 간으로 운반되어 독성이 약한 요소로 바뀝니다.",
+          "organKo": "간"
+        },
+        {
+          "stepNumber": 4,
+          "titleKo": "콩팥에서 오줌으로 배설",
+          "descriptionKo": "요소는 혈액을 따라 콩팥으로 이동해 걸러진 뒤 오줌(일부는 땀)으로 몸 밖으로 배설됩니다.",
+          "organKo": "콩팥 (및 피부)"
+        }
+      ],
+      "teacherTip": "단백질에만 있는 원소 '질소(N)'가 암모니아 생성과 간 해독(요소 전환)의 원인임을 3대 영양소 비교표로 짚어 주세요."
+    }
+  ],
+  "liverConversion": {
+    "fromSubstance": "NH3",
+    "fromNameKo": "암모니아 (NH₃)",
+    "toSubstance": "urea",
+    "toNameKo": "요소",
+    "organKo": "간",
+    "toxicityChangeKo": "독성이 매우 강함 → 독성이 약한 물질로 무해화",
+    "pathwayKo": [
+      "조직 세포 (단백질 세포 호흡 → 암모니아 생성)",
+      "혈액 (모세혈관 → 간으로 운반)",
+      "간 (암모니아 → 요소로 전환)",
+      "혈액 (콩팥동맥을 통해 콩팥으로 운반)",
+      "콩팥 (네프론에서 여과·분비 → 오줌 생성)"
+    ],
+    "explanationKo": "암모니아(NH₃)는 적은 양으로도 신경과 세포에 치명적인 독성을 띱니다. 따라서 우리 몸은 암모니아를 혈액으로 곧바로 간에 보내 독성이 훨씬 약하고 물에 잘 녹는 '요소'로 바꾼 뒤, 콩팥을 통해 오줌으로 안전하게 배설합니다."
+  },
+  "excretionPathways": [
+    {
+      "wasteId": "CO2",
+      "nameKo": "이산화탄소",
+      "formula": "CO₂",
+      "sourceNutrientsKo": "탄수화물, 지방, 단백질 모두",
+      "routes": [
+        {
+          "organKo": "폐",
+          "formKo": "날숨",
+          "systemKo": "호흡계",
+          "detailKo": "혈액을 타고 폐포로 운반된 뒤 숨을 내쉴 때 기체 상태로 몸 밖으로 나갑니다."
+        }
+      ]
+    },
+    {
+      "wasteId": "H2O",
+      "nameKo": "물",
+      "formula": "H₂O",
+      "sourceNutrientsKo": "탄수화물, 지방, 단백질 모두",
+      "routes": [
+        {
+          "organKo": "폐",
+          "formKo": "날숨 (수증기)",
+          "systemKo": "호흡계",
+          "detailKo": "호흡할 때 폐에서 수증기 형태로 날숨에 섞여 배출됩니다. (추운 날 입김)"
+        },
+        {
+          "organKo": "콩팥",
+          "formKo": "오줌",
+          "systemKo": "배설계",
+          "detailKo": "여과된 물 중 몸에 필요한 99%를 재흡수한 뒤 남는 물이 오줌의 주성분으로 배설됩니다."
+        },
+        {
+          "organKo": "피부",
+          "formKo": "땀",
+          "systemKo": "피부 (땀샘)",
+          "detailKo": "체온 조절과 함께 땀샘을 통해 물과 소량의 노폐물이 배출됩니다."
+        }
+      ]
+    },
+    {
+      "wasteId": "NH3",
+      "nameKo": "암모니아",
+      "formula": "NH₃",
+      "sourceNutrientsKo": "단백질 (질소 N 포함)",
+      "routes": [
+        {
+          "organKo": "간 (전환 기관)",
+          "formKo": "요소로 전환 후 이동",
+          "systemKo": "소화·순환 연계",
+          "detailKo": "독성이 강해 그대로 배설하지 않고 간에서 독성이 약한 요소로 바뀐 뒤 혈액을 타고 콩팥이나 피부로 갑니다."
+        }
+      ]
+    },
+    {
+      "wasteId": "urea",
+      "nameKo": "요소",
+      "formula": "CO(NH₂)₂",
+      "sourceNutrientsKo": "단백질 (암모니아가 간에서 전환)",
+      "routes": [
+        {
+          "organKo": "콩팥",
+          "formKo": "오줌",
+          "systemKo": "배설계",
+          "detailKo": "대부분의 요소는 콩팥의 네프론에서 여과 및 분비 과정을 거쳐 오줌으로 배설됩니다."
+        },
+        {
+          "organKo": "피부",
+          "formKo": "땀",
+          "systemKo": "피부 (땀샘)",
+          "detailKo": "소량의 요소는 땀샘을 통해 땀에 섞여 몸 밖으로 배출됩니다."
+        }
+      ]
+    }
+  ],
+  "excretionVsEgestion": {
+    "excretion": {
+      "termKo": "배설",
+      "termEn": "Excretion",
+      "definitionKo": "조직 세포에서 영양소가 세포 호흡에 사용된 결과 만들어진 노폐물(이산화탄소, 물, 요소 등)을 혈액을 거쳐 폐, 콩팥, 피부 등을 통해 몸 밖으로 내보내는 과정입니다.",
+      "originKo": "세포 호흡의 결과물 (혈액을 통해 운반됨)",
+      "examplesKo": ["오줌 속 요소·물·무기염류 배설", "날숨 속 이산화탄소·수증기 배출", "땀 속 물·요소·무기염류 배출"],
+      "organsKo": ["콩팥", "폐", "피부(땀샘)"]
+    },
+    "egestion": {
+      "termKo": "배출 (배변)",
+      "termEn": "Egestion / Defecation",
+      "definitionKo": "입으로 섭취한 음식물 중 소화·흡수되지 않고 남은 음식물 찌꺼기가 소화관을 지나 대변으로 몸 밖으로 나가는 과정입니다.",
+      "originKo": "소화되지 않은 음식물 찌꺼기 (세포 호흡 노폐물이 아님)",
+      "examplesKo": ["식이섬유 등 소화되지 않은 음식물 찌꺼기의 대변 배출"],
+      "organsKo": ["대장", "항문"]
+    },
+    "keyComparisonPointKo": "대변으로 나가는 물질은 세포 속으로 흡수되어 세포 호흡을 거친 노폐물이 아니므로 과학에서는 '배설'이 아니라 '배출(배변)'이라고 구분합니다."
+  },
+  "organs": [
+    {
+      "id": "renal_artery",
+      "nameKo": "콩팥동맥",
+      "nameEn": "Renal Artery",
+      "category": "urinary_organ",
+      "locationKo": "심장에서 나와 콩팥의 오목한 부분으로 들어가는 혈관",
+      "functionKo": "온몸에서 모은 노폐물(요소 등)이 많이 포함된 혈액을 콩팥으로 운반합니다.",
+      "keyFactKo": "콩팥정맥에 비해 요소의 농도가 훨씬 높습니다.",
+      "connectedTo": ["kidney", "glomerulus"],
+      "teacherTip": "붉은색 혈관으로 들어오는 혈액이 '아직 걸러지지 않아 노폐물(요소)이 많은 혈액'임을 먼저 짚어 주세요.",
+      "blindLabelHintKo": "노폐물이 많은 혈액이 콩팥으로 들어오는 혈관"
+    },
+    {
+      "id": "renal_vein",
+      "nameKo": "콩팥정맥",
+      "nameEn": "Renal Vein",
+      "category": "urinary_organ",
+      "locationKo": "콩팥에서 나와 심장으로 돌아가는 혈관",
+      "functionKo": "콩팥에서 노폐물이 걸러진 깨끗한 혈액을 심장으로 돌려보냅니다.",
+      "keyFactKo": "요소가 오줌으로 빠져나갔으므로 콩팥동맥보다 요소 농도가 현저히 낮습니다.",
+      "connectedTo": ["kidney", "peritubular_capillaries"],
+      "teacherTip": "'동맥과 정맥 중 더 깨끗한(요소가 적은) 혈액이 흐르는 곳은 어디일까요?'라고 발문해 보세요.",
+      "blindLabelHintKo": "노폐물이 걸러진 깨끗한 혈액이 나가는 혈관"
+    },
+    {
+      "id": "kidney",
+      "nameKo": "콩팥",
+      "nameEn": "Kidney",
+      "category": "urinary_organ",
+      "locationKo": "등쪽 허리 양옆에 한 쌍(좌·우 2개)으로 위치한 강낭콩 모양 기관",
+      "functionKo": "혈액 속의 노폐물(요소 등)과 여분의 물·무기염류를 걸러 오줌을 생성합니다.",
+      "keyFactKo": "겉질, 속질, 콩팥깔때기의 3층 구조로 이루어져 있으며 한쪽 콩팥에 약 100만 개의 네프론이 있습니다.",
+      "connectedTo": ["renal_artery", "renal_vein", "kidney_cortex", "kidney_medulla", "renal_pelvis", "ureter"],
+      "teacherTip": "주먹만 한 크기 안에 약 100만 개의 작은 정수기(네프론)가 들어있다고 비유하면 이해가 빠릅니다.",
+      "blindLabelHintKo": "혈액 속 노폐물을 걸러 오줌을 만드는 기관"
+    },
+    {
+      "id": "kidney_cortex",
+      "nameKo": "콩팥 겉질",
+      "nameEn": "Renal Cortex",
+      "category": "kidney_layer",
+      "locationKo": "콩팥의 가장 바깥쪽 붉은색 층",
+      "functionKo": "네프론의 말피기소체(사구체 + 보먼주머니)가 주로 분포하여 혈액 여과가 집중적으로 일어납니다.",
+      "keyFactKo": "모세혈관이 뭉친 사구체가 많아 붉게 보입니다.",
+      "connectedTo": ["kidney", "malpighian_corpuscle", "kidney_medulla"],
+      "teacherTip": "콩팥 단면에서 바깥쪽 겉질에 점처럼 박혀 있는 구조가 바로 말피기소체임을 확대 그림과 연결하세요.",
+      "blindLabelHintKo": "말피기소체가 분포하는 콩팥의 바깥쪽 부분"
+    },
+    {
+      "id": "kidney_medulla",
+      "nameKo": "콩팥 속질",
+      "nameEn": "Renal Medulla",
+      "category": "kidney_layer",
+      "locationKo": "콩팥 겉질의 안쪽에 부채꼴 무늬로 배열된 층",
+      "functionKo": "세뇨관과 집합관이 뻗어 내려오며 물과 무기염류의 재흡수 및 분비가 활발히 일어납니다.",
+      "keyFactKo": "세뇨관과 집합관이 모여 있어 줄무늬처럼 보입니다.",
+      "connectedTo": ["kidney_cortex", "renal_tubule", "collecting_duct", "renal_pelvis"],
+      "teacherTip": "겉질에서 여과된 원뇨가 속질의 긴 세뇨관과 집합관을 지나면서 농축되어 오줌이 됨을 설명하세요.",
+      "blindLabelHintKo": "세뇨관과 집합관이 뻗어 있는 콩팥의 안쪽 부분"
+    },
+    {
+      "id": "renal_pelvis",
+      "nameKo": "콩팥깔때기",
+      "nameEn": "Renal Pelvis",
+      "category": "kidney_layer",
+      "locationKo": "콩팥 가장 안쪽의 깔때기 모양 빈 공간",
+      "functionKo": "집합관을 통해 흘러나온 오줌이 일시적으로 모인 뒤 오줌관으로 이동하는 통로입니다.",
+      "keyFactKo": "콩팥깔때기에 모인 액체는 이미 재흡수와 분비가 끝난 최종 '오줌'입니다.",
+      "connectedTo": ["kidney_medulla", "collecting_duct", "ureter"],
+      "teacherTip": "성분 농도 분석표에서 '오줌(C)'을 채취할 수 있는 대표 지점이 콩팥깔때기(또는 방광)임을 짚어 주세요.",
+      "blindLabelHintKo": "만들어진 오줌이 모이는 콩팥 가장 안쪽의 빈 공간"
+    },
+    {
+      "id": "ureter",
+      "nameKo": "오줌관",
+      "nameEn": "Ureter",
+      "category": "urinary_organ",
+      "locationKo": "양쪽 콩팥깔때기에서 아래쪽 방광까지 이어지는 한 쌍의 긴 관",
+      "functionKo": "콩팥에서 만들어진 오줌을 방광으로 운반합니다.",
+      "keyFactKo": "중력뿐만 아니라 관 벽의 연동 운동으로 오줌을 아래로 내려보냅니다.",
+      "connectedTo": ["renal_pelvis", "bladder"],
+      "teacherTip": "학생들이 '오줌관'과 '요도'의 이름을 헷갈려 하므로 [콩팥→(오줌관)→방광→(요도)→몸 밖] 순서를 강조하세요.",
+      "blindLabelHintKo": "콩팥과 방광을 연결해 오줌을 운반하는 관"
+    },
+    {
+      "id": "bladder",
+      "nameKo": "방광",
+      "nameEn": "Urinary Bladder",
+      "category": "urinary_organ",
+      "locationKo": "아랫배 골반 안쪽에 위치한 신축성 있는 근육 주머니",
+      "functionKo": "오줌관을 통해 내려온 오줌을 일정량 모일 때까지 일시적으로 저장합니다.",
+      "keyFactKo": "오줌이 차면 팽창하여 배뇨 신호를 보냅니다(오줌 생성 장소가 아님!).",
+      "connectedTo": ["ureter", "urethra"],
+      "teacherTip": "'방광은 오줌을 만드는 곳일까요, 저장하는 곳일까요?'라는 질문으로 오줌 생성 기관(콩팥)과 저장 기관(방광)을 구분하게 하세요.",
+      "blindLabelHintKo": "오줌을 일시적으로 저장하는 주머니"
+    },
+    {
+      "id": "urethra",
+      "nameKo": "요도",
+      "nameEn": "Urethra",
+      "category": "urinary_organ",
+      "locationKo": "방광 아래쪽에서 몸 밖으로 이어지는 마지막 관",
+      "functionKo": "방광에 저장되어 있던 오줌을 몸 밖으로 내보냅니다.",
+      "keyFactKo": "오줌관(2개)과 달리 요도는 몸 밖으로 나가는 1개의 관입니다.",
+      "connectedTo": ["bladder"],
+      "teacherTip": "오줌관(콩팥→방광)과 요도(방광→몸 밖)의 위치와 개수를 비교 질문하세요.",
+      "blindLabelHintKo": "방광의 오줌을 몸 밖으로 내보내는 관"
+    },
+    {
+      "id": "malpighian_corpuscle",
+      "nameKo": "말피기소체",
+      "nameEn": "Malpighian Corpuscle",
+      "category": "nephron_part",
+      "locationKo": "콩팥의 겉질에 분포",
+      "functionKo": "사구체와 보먼주머니를 합쳐 부르는 구조로, 혈액 속 작은 물질을 여과하는 단위입니다.",
+      "keyFactKo": "말피기소체 = 사구체 + 보먼주머니 (네프론 = 말피기소체 + 세뇨관).",
+      "connectedTo": ["glomerulus", "bowmans_capsule", "kidney_cortex"],
+      "teacherTip": "용어 포함 관계를 도식으로 써주세요: [네프론 = 말피기소체(사구체 + 보먼주머니) + 세뇨관].",
+      "blindLabelHintKo": "사구체와 보먼주머니를 합쳐서 부르는 구조"
+    },
+    {
+      "id": "glomerulus",
+      "nameKo": "사구체",
+      "nameEn": "Glomerulus",
+      "category": "nephron_part",
+      "locationKo": "콩팥 겉질, 보먼주머니 안쪽에 위치",
+      "functionKo": "콩팥동맥에서 갈라진 모세혈관이 실타래처럼 뭉친 구조로, 높은 혈압을 이용해 작은 물질을 여과시킵니다.",
+      "keyFactKo": "들어오는 혈관이 나가는 혈관보다 굵어 혈압이 매우 높으며, 미세 틈새로 작은 물질만 빠져나갑니다.",
+      "connectedTo": ["renal_artery", "bowmans_capsule", "peritubular_capillaries"],
+      "teacherTip": "실타래(사구체)가 체(거름망) 역할을 하여 혈구와 단백질 같은 큰 알갱이는 못 빠져나간다고 설명하세요.",
+      "blindLabelHintKo": "모세혈관이 실타래처럼 뭉쳐 여과가 일어나는 곳"
+    },
+    {
+      "id": "bowmans_capsule",
+      "nameKo": "보먼주머니",
+      "nameEn": "Bowman's Capsule",
+      "category": "nephron_part",
+      "locationKo": "콩팥 겉질, 사구체를 감싸는 이중 컵 모양 구조",
+      "functionKo": "사구체에서 여과되어 나온 액체(원뇨)를 받아 세뇨관으로 보냅니다.",
+      "keyFactKo": "보먼주머니 속 액체(원뇨)에는 혈구와 단백질이 없고 포도당·아미노산·요소·무기염류·물이 혈장과 같은 농도로 들어 있습니다.",
+      "connectedTo": ["glomerulus", "renal_tubule"],
+      "teacherTip": "보먼주머니는 '여과액을 받아내는 깔때기 겸 주머니'로, 이 안의 액체가 바로 시험에 나오는 원뇨(B)임을 연결해 주세요.",
+      "blindLabelHintKo": "사구체를 둘러싸고 여과된 물질(원뇨)을 받는 주머니"
+    },
+    {
+      "id": "renal_tubule",
+      "nameKo": "세뇨관",
+      "nameEn": "Renal Tubule",
+      "category": "nephron_part",
+      "locationKo": "보먼주머니에 이어져 콩팥 겉질에서 속질까지 길게 구불구불 뻗은 관",
+      "functionKo": "원뇨가 지나가는 동안 모세혈관과 물질을 교환하며 재흡수(세뇨관→모세혈관)와 분비(모세혈관→세뇨관)가 일어납니다.",
+      "keyFactKo": "포도당과 아미노산은 이곳에서 100% 재흡수되며 물의 대부분도 재흡수됩니다.",
+      "connectedTo": ["bowmans_capsule", "peritubular_capillaries", "collecting_duct"],
+      "teacherTip": "세뇨관이 길고 구불구불한 이유는 모세혈관과 만나는 시간과 면적을 늘려 재흡수·분비를 효율적으로 하기 위함입니다.",
+      "blindLabelHintKo": "보먼주머니와 연결되어 재흡수와 분비가 일어나는 가늘고 긴 관"
+    },
+    {
+      "id": "peritubular_capillaries",
+      "nameKo": "세뇨관을 둘러싼 모세혈관",
+      "nameEn": "Peritubular Capillaries",
+      "category": "nephron_part",
+      "locationKo": "사구체에서 나온 혈관이 세뇨관을 그물처럼 감싸고 있는 혈관",
+      "functionKo": "세뇨관에서 재흡수된 포도당·아미노산·물·무기염류를 돌려받고, 미처 여과되지 않은 요소를 세뇨관으로 분비한 뒤 콩팥정맥으로 합류합니다.",
+      "keyFactKo": "재흡수될 때는 물질을 '받는 쪽', 분비할 때는 노폐물을 '내보내는 쪽'이 됩니다.",
+      "connectedTo": ["glomerulus", "renal_tubule", "renal_vein"],
+      "teacherTip": "화살표 방향이 헷갈릴 때 '우리 몸이 다시 쓰고 싶은 건 혈관(모세혈관)으로, 버릴 건 관(세뇨관)으로'라고 기억하게 하세요.",
+      "blindLabelHintKo": "세뇨관을 감싸며 재흡수 물질을 받고 노폐물을 분비하는 혈관"
+    },
+    {
+      "id": "collecting_duct",
+      "nameKo": "집합관",
+      "nameEn": "Collecting Duct",
+      "category": "nephron_part",
+      "locationKo": "콩팥 속질에서 콩팥깔때기로 연결되는 관",
+      "functionKo": "여러 개의 세뇨관이 합쳐져 오줌을 모으고, 마지막 수분 재흡수 조절을 거친 뒤 콩팥깔때기로 내보냅니다.",
+      "keyFactKo": "여러 네프론에서 만들어진 오줌이 한데 모이는 최종 수거 관입니다.",
+      "connectedTo": ["renal_tubule", "renal_pelvis", "kidney_medulla"],
+      "teacherTip": "집합관은 여러 네프론의 세뇨관이 모이는 공동 통로로, 속질을 지나 콩팥깔때기로 오줌을 모아 줍니다.",
+      "blindLabelHintKo": "여러 세뇨관이 모여 오줌을 콩팥깔때기로 보내는 관"
+    }
+  ],
+  "urineStages": [
+    {
+      "id": "filtration",
+      "order": 1,
+      "nameKo": "여과",
+      "nameEn": "Filtration",
+      "fromOrganId": "glomerulus",
+      "toOrganId": "bowmans_capsule",
+      "fromNameKo": "사구체",
+      "toNameKo": "보먼주머니",
+      "directionKo": "사구체 → 보먼주머니",
+      "drivingForceKo": "사구체 내부의 높은 혈압 차이 (물리적 크기 차이에 의한 거름)",
+      "movedSubstances": ["water", "urea", "glucose", "amino_acid", "salt"],
+      "retainedSubstances": ["rbc", "protein"],
+      "summaryKo": "혈압에 의해 크기가 작은 물질만 사구체에서 보먼주머니로 빠져나가는 과정",
+      "detailKo": "사구체의 혈압이 높기 때문에 모세혈관 벽의 미세한 구멍을 통과할 수 있는 작은 물질(물, 요소, 포도당, 아미노산, 무기염류)은 보먼주머니로 여과되어 '원뇨'가 됩니다. 반면 크기가 큰 적혈구와 단백질은 통과하지 못하고 혈관에 남습니다.",
+      "teacherTip": "여과는 '필요한지 아닌지'를 가리지 않고 오직 '크기가 작은지 큰지'만 따져서 걸러낸다는 점이 핵심입니다. 그래서 포도당도 같이 빠져나옵니다!"
+    },
+    {
+      "id": "reabsorption",
+      "order": 2,
+      "nameKo": "재흡수",
+      "nameEn": "Reabsorption",
+      "fromOrganId": "renal_tubule",
+      "toOrganId": "peritubular_capillaries",
+      "fromNameKo": "세뇨관",
+      "toNameKo": "모세혈관",
+      "directionKo": "세뇨관 → 모세혈관",
+      "drivingForceKo": "우리 몸에 필요한 영양소와 수분을 되찾기 위한 선택적 흡수",
+      "movedSubstances": ["glucose", "amino_acid", "water", "salt"],
+      "retainedSubstances": ["urea"],
+      "summaryKo": "세뇨관을 지나는 원뇨에서 몸에 필요한 물질을 모세혈관으로 다시 흡수하는 과정",
+      "detailKo": "보먼주머니로 여과되었던 물질 중 몸에 꼭 필요한 포도당과 아미노산은 100% 모세혈관으로 재흡수됩니다. 물(약 99%)과 무기염류도 몸의 상태에 따라 필요한 만큼 대부분 재흡수됩니다.",
+      "teacherTip": "여과 때 실수로 함께 빠져나온 보석(포도당·아미노산)과 물(99%)을 세뇨관에서 다시 주워 담는 과정이라고 비유해 주세요."
+    },
+    {
+      "id": "secretion",
+      "order": 3,
+      "nameKo": "분비",
+      "nameEn": "Secretion",
+      "fromOrganId": "peritubular_capillaries",
+      "toOrganId": "renal_tubule",
+      "fromNameKo": "모세혈관",
+      "toNameKo": "세뇨관",
+      "directionKo": "모세혈관 → 세뇨관",
+      "drivingForceKo": "혈액에 남은 노폐물을 끝까지 제거하기 위한 능동적 이동",
+      "movedSubstances": ["urea"],
+      "retainedSubstances": ["rbc", "protein", "glucose", "amino_acid"],
+      "summaryKo": "사구체에서 미처 여과되지 않고 혈액에 남아 있던 노폐물을 모세혈관에서 세뇨관으로 내보내는 과정",
+      "detailKo": "사구체에서 한 번에 다 여과되지 못하고 모세혈관으로 넘어온 요소 등의 노폐물이 세뇨관으로 추가 이동합니다. 이로써 혈액이 더욱 깨끗해지고 오줌 속 요소 배출량이 증가합니다.",
+      "teacherTip": "분비의 방향(모세혈관 → 세뇨관)은 재흡수(세뇨관 → 모세혈관)와 정반대입니다. 두 화살표의 방향을 반드시 비교해 주세요."
+    }
+  ],
+  "renalVesselComparison": {
+    "titleKo": "콩팥동맥 vs 콩팥정맥 혈액 성분 비교",
+    "keyTakeawayKo": "콩팥에서 여과와 분비를 거쳐 요소가 오줌으로 빠져나가므로, 콩팥정맥은 콩팥동맥보다 요소 농도가 현저히 낮습니다.",
+    "artery": {
+      "organId": "renal_artery",
+      "nameKo": "콩팥동맥 (들어오는 혈관)",
+      "ureaLevelKo": "높음 (여과 전)",
+      "oxygenLevelKo": "높음",
+      "co2LevelKo": "낮음",
+      "descriptionKo": "심장에서 출발하여 온몸의 노폐물(요소)과 산소를 싣고 콩팥으로 들어오는 혈액입니다."
+    },
+    "vein": {
+      "organId": "renal_vein",
+      "nameKo": "콩팥정맥 (나가는 혈관)",
+      "ureaLevelKo": "현저히 낮음 (노폐물 제거됨)",
+      "oxygenLevelKo": "낮음 (콩팥 세포 호흡에 사용)",
+      "co2LevelKo": "높음 (콩팥 세포 호흡 결과 생성)",
+      "descriptionKo": "콩팥에서 요소 등 노폐물이 오줌으로 빠져나간 뒤, 포도당과 물 등 필요한 물질은 재흡수되어 돌아가는 깨끗한 혈액입니다."
+    },
+    "substanceChanges": [
+      {
+        "substanceNameKo": "요소",
+        "trend": "decreased",
+        "comparisonKo": "콩팥정맥이 콩팥동맥보다 현저히 감소 (오줌으로 배설됨)"
+      },
+      {
+        "substanceNameKo": "산소",
+        "trend": "decreased",
+        "comparisonKo": "콩팥 세포가 세포 호흡에 사용하므로 감소"
+      },
+      {
+        "substanceNameKo": "이산화탄소",
+        "trend": "increased",
+        "comparisonKo": "콩팥 세포 호흡 결과 생성되므로 증가"
+      },
+      {
+        "substanceNameKo": "적혈구·혈장 단백질",
+        "trend": "unchanged",
+        "comparisonKo": "여과되지 않아 혈관에 그대로 유지"
+      },
+      {
+        "substanceNameKo": "포도당·아미노산",
+        "trend": "unchanged",
+        "comparisonKo": "여과된 후 100% 재흡수되어 혈중 유지 (일부 세포 호흡 소비 제외)"
+      }
+    ],
+    "teacherTip": "동맥과 정맥 이름 때문에 '동맥이 무조건 좋은 피, 정맥은 나쁜 피'라고 오해하는 학생이 많습니다. 노폐물(요소) 기준으로는 콩팥정맥이 훨씬 깨끗하다는 점을 꼭 짚어주세요."
+  },
+  "zones": [
+    {
+      "id": "plasma",
+      "code": "A",
+      "nameKo": "혈장 (A)",
+      "locationKo": "콩팥동맥 및 사구체 내부 혈액",
+      "organId": "glomerulus",
+      "descriptionKo": "여과가 일어나기 전 사구체 속 혈액의 액체 성분입니다. 혈장 단백질(7.5)을 포함한 모든 용질이 들어 있습니다."
+    },
+    {
+      "id": "filtrate",
+      "code": "B",
+      "nameKo": "원뇨 (B)",
+      "locationKo": "보먼주머니 속 액체",
+      "organId": "bowmans_capsule",
+      "descriptionKo": "사구체에서 보먼주머니로 여과된 직후의 액체입니다. 단백질은 없고(0), 포도당·아미노산·요소·무기염류 농도는 혈장과 같습니다."
+    },
+    {
+      "id": "urine",
+      "code": "C",
+      "nameKo": "오줌 (C)",
+      "locationKo": "집합관 및 콩팥깔때기·방광 속 액체",
+      "organId": "renal_pelvis",
+      "descriptionKo": "세뇨관에서 재흡수와 분비를 모두 마친 최종 오줌입니다. 정상인은 포도당·아미노산·단백질이 0이며 요소 농도가 약 67배 진해집니다."
+    }
+  ],
+  "concentrationPresets": {
+    "normal": {
+      "id": "normal",
+      "labelKo": "정상인",
+      "badgeKo": "정상 상태",
+      "summaryKo": "여과·재흡수·분비가 정상 작동하여 영양소는 보존되고 요소 등 노폐물만 농축 배출됩니다.",
+      "mechanismKo": "단백질은 크기가 커서 여과되지 않고, 포도당·아미노산은 여과 후 100% 재흡수되며, 물 99% 재흡수 및 요소 분비로 요소가 약 67배 농축됩니다.",
+      "rbcStatusKo": "적혈구: 혈관 잔류 (오줌에서 검출 안 됨)",
+      "keyDiagnosticFindingKo": "오줌(C)에서 단백질 = 0, 포도당 = 0, 요소 = 2.0 g/100mL",
+      "concentrations": [
+        {
+          "substanceId": "protein",
+          "nameKo": "단백질",
+          "plasma": 7.5,
+          "filtrate": 0,
+          "urine": 0,
+          "unit": "g/100mL",
+          "interpretationKo": "크기가 커서 사구체에서 여과되지 않으므로 원뇨(B)와 오줌(C) 모두 0입니다."
+        },
+        {
+          "substanceId": "glucose",
+          "nameKo": "포도당",
+          "plasma": 0.1,
+          "filtrate": 0.1,
+          "urine": 0,
+          "unit": "g/100mL",
+          "interpretationKo": "여과되어 원뇨(0.1)에 들어가지만 세뇨관에서 100% 재흡수되어 오줌에서는 0입니다."
+        },
+        {
+          "substanceId": "amino_acid",
+          "nameKo": "아미노산",
+          "plasma": 0.05,
+          "filtrate": 0.05,
+          "urine": 0,
+          "unit": "g/100mL",
+          "interpretationKo": "여과된 뒤 세뇨관에서 100% 재흡수되므로 오줌에서는 검출되지 않습니다."
+        },
+        {
+          "substanceId": "urea",
+          "nameKo": "요소",
+          "plasma": 0.03,
+          "filtrate": 0.03,
+          "urine": 2.0,
+          "unit": "g/100mL",
+          "interpretationKo": "여과된 후 재흡수되지 않고 추가 분비되며, 물 99% 재흡수로 농도가 약 67배 증가합니다."
+        },
+        {
+          "substanceId": "salt",
+          "nameKo": "무기염류",
+          "plasma": 0.9,
+          "filtrate": 0.9,
+          "urine": 1.5,
+          "unit": "g/100mL",
+          "interpretationKo": "여과 후 필요한 만큼(~95%) 재흡수되고 남는 성분이 물 감소에 의해 농축 배출됩니다."
+        },
+        {
+          "substanceId": "water",
+          "nameKo": "물",
+          "plasma": 91.0,
+          "filtrate": 98.9,
+          "urine": 96.5,
+          "unit": "g/100mL",
+          "interpretationKo": "여과된 전체 물의 약 99%가 재흡수되어 오줌의 전체 양이 약 1/100로 줄어듭니다."
+        }
+      ]
+    },
+    "diabetes": {
+      "id": "diabetes",
+      "labelKo": "당뇨병 환자",
+      "badgeKo": "재흡수 한계 초과",
+      "summaryKo": "혈당(혈장 포도당 농도)이 과도하게 높아 세뇨관이 모든 포도당을 재흡수하지 못해 오줌으로 포도당이 검출됩니다.",
+      "mechanismKo": "사구체는 정상이므로 단백질은 여과되지 않습니다. 그러나 혈장 포도당(0.25)이 너무 많아 원뇨(0.25)에 다량 여과되고, 세뇨관 재흡수 한계를 초과한 포도당이 오줌(0.8)으로 빠져나갑니다.",
+      "rbcStatusKo": "적혈구: 혈관 잔류 (오줌에서 검출 안 됨)",
+      "keyDiagnosticFindingKo": "오줌(C)에서 포도당 검출 (0.8 g/100mL), 단백질은 0",
+      "concentrations": [
+        {
+          "substanceId": "protein",
+          "nameKo": "단백질",
+          "plasma": 7.5,
+          "filtrate": 0,
+          "urine": 0,
+          "unit": "g/100mL",
+          "interpretationKo": "사구체 여과막은 정상이므로 단백질은 여과되지 않아 원뇨와 오줌 모두 0입니다."
+        },
+        {
+          "substanceId": "glucose",
+          "nameKo": "포도당",
+          "plasma": 0.25,
+          "filtrate": 0.25,
+          "urine": 0.8,
+          "unit": "g/100mL",
+          "interpretationKo": "혈중 포도당 농도가 매우 높아 세뇨관 재흡수 한계를 초과하므로 오줌에서 포도당(0.8)이 검출됩니다."
+        },
+        {
+          "substanceId": "amino_acid",
+          "nameKo": "아미노산",
+          "plasma": 0.05,
+          "filtrate": 0.05,
+          "urine": 0,
+          "unit": "g/100mL",
+          "interpretationKo": "여과된 아미노산은 세뇨관에서 100% 재흡수됩니다."
+        },
+        {
+          "substanceId": "urea",
+          "nameKo": "요소",
+          "plasma": 0.03,
+          "filtrate": 0.03,
+          "urine": 2.0,
+          "unit": "g/100mL",
+          "interpretationKo": "요소는 정상적으로 여과·분비 및 농축되어 오줌으로 배설됩니다."
+        },
+        {
+          "substanceId": "salt",
+          "nameKo": "무기염류",
+          "plasma": 0.9,
+          "filtrate": 0.9,
+          "urine": 1.5,
+          "unit": "g/100mL",
+          "interpretationKo": "체액 조절에 따라 필요한 만큼 재흡수되고 나머지는 배출됩니다."
+        },
+        {
+          "substanceId": "water",
+          "plasma": 90.8,
+          "filtrate": 98.7,
+          "urine": 95.7,
+          "unit": "g/100mL",
+          "interpretationKo": "오줌 속 높은 포도당 농도 때문에 물 재흡수가 다소 저하되어 소변량이 늘어납니다."
+        }
+      ]
+    },
+    "proteinuria": {
+      "id": "proteinuria",
+      "labelKo": "단백뇨 (사구체 손상)",
+      "badgeKo": "여과막 손상",
+      "summaryKo": "사구체 모세혈관 벽이 손상되어 원래 통과할 수 없던 단백질이 여과되어 오줌에서 검출됩니다.",
+      "mechanismKo": "손상된 사구체 틈새로 단백질이 보먼주머니로 빠져나와 원뇨(0.8)에 섞이며, 세뇨관에서 재흡수되지 못하고 물 재흡수로 농축되어 오줌(1.2)에서 검출됩니다.",
+      "rbcStatusKo": "적혈구: 혈관 잔류 (심한 손상 시 혈뇨 가능하나 본 프리셋은 단백뇨 단계)",
+      "keyDiagnosticFindingKo": "원뇨(B) 0.8 → 오줌(C) 1.2 g/100mL로 단백질 검출, 포도당은 0",
+      "concentrations": [
+        {
+          "substanceId": "protein",
+          "nameKo": "단백질",
+          "plasma": 7.5,
+          "filtrate": 0.8,
+          "urine": 1.2,
+          "unit": "g/100mL",
+          "interpretationKo": "사구체 모세혈관 손상으로 단백질이 여과되어 원뇨(0.8)에 나타나고, 물 재흡수로 농축되어 오줌(1.2)으로 배출됩니다."
+        },
+        {
+          "substanceId": "glucose",
+          "nameKo": "포도당",
+          "plasma": 0.1,
+          "filtrate": 0.1,
+          "urine": 0,
+          "unit": "g/100mL",
+          "interpretationKo": "세뇨관 재흡수 기능은 정상이므로 여과된 포도당은 100% 재흡수됩니다."
+        },
+        {
+          "substanceId": "amino_acid",
+          "nameKo": "아미노산",
+          "plasma": 0.05,
+          "filtrate": 0.05,
+          "urine": 0,
+          "unit": "g/100mL",
+          "interpretationKo": "여과된 아미노산은 세뇨관에서 100% 재흡수됩니다."
+        },
+        {
+          "substanceId": "urea",
+          "nameKo": "요소",
+          "plasma": 0.03,
+          "filtrate": 0.03,
+          "urine": 2.0,
+          "unit": "g/100mL",
+          "interpretationKo": "정상과 동일하게 여과·분비 및 물 재흡수로 농축되어 배설됩니다."
+        },
+        {
+          "substanceId": "salt",
+          "nameKo": "무기염류",
+          "plasma": 0.9,
+          "filtrate": 0.9,
+          "urine": 1.5,
+          "unit": "g/100mL",
+          "interpretationKo": "필요한 만큼 재흡수되고 나머지가 오줌으로 배출됩니다."
+        },
+        {
+          "substanceId": "water",
+          "plasma": 91.0,
+          "filtrate": 98.1,
+          "urine": 95.3,
+          "unit": "g/100mL",
+          "interpretationKo": "대부분의 물이 세뇨관에서 모세혈관으로 재흡수됩니다."
+        }
+      ]
+    }
+  },
+  "ureaConcentrationExplanation": {
+    "plasmaConcentration": 0.03,
+    "filtrateConcentration": 0.03,
+    "urineConcentration": 2.0,
+    "unit": "g/100mL",
+    "foldIncreaseExact": 66.67,
+    "foldIncreaseApproxLabel": "약 67배 (60배 이상)",
+    "waterReabsorptionPercent": 99,
+    "volumeReductionExampleKo": "하루에 사구체에서 약 180L의 원뇨가 만들어지지만, 물의 약 99%가 세뇨관에서 재흡수되면서 최종 오줌은 약 1.5L(약 1/100 부피)로 줄어듭니다.",
+    "reasonsKo": [
+      "물의 대량 재흡수(99%): 원뇨에 있던 물이 거의 모두 모세혈관으로 되돌아가면서 용액 전체 부피가 크게 줄어 요소가 고농도로 농축됩니다.",
+      "요소의 비재흡수: 요소는 노폐물이므로 세뇨관에서 모세혈관으로 재흡수되지 않고 오줌에 그대로 남습니다.",
+      "요소의 추가 분비: 사구체에서 미처 여과되지 않고 혈액에 남아 있던 요소가 모세혈관에서 세뇨관으로 추가 분비되어 오줌 속 요소 양이 더 늘어납니다."
+    ],
+    "teacherTip": "소금물에서 물만 99% 증발시키면 소금 농도가 훨씬 짜지는 원리(농축)와 같다고 설명하면 학생들이 직관적으로 이해합니다."
+  },
+  "oxQuizzes": [
+    {
+      "id": "quiz_1",
+      "number": 1,
+      "statementKo": "배설은 소화되지 않은 음식물 찌꺼기를 대변으로 내보내는 과정이다.",
+      "answer": "X",
+      "targetMisconceptionKo": "배설과 배출(배변)의 혼동",
+      "explanationKo": "소화되지 않은 음식물 찌꺼기를 대변으로 내보내는 것은 '배출(배변)'입니다. '배설'은 세포 호흡 결과 생성된 노폐물(이산화탄소, 물, 요소 등)을 몸 밖으로 내보내는 과정입니다.",
+      "relatedTab": "nutrients"
+    },
+    {
+      "id": "quiz_2",
+      "number": 2,
+      "statementKo": "포도당은 분자 크기가 커서 사구체에서 보먼주머니로 여과되지 않는다.",
+      "answer": "X",
+      "targetMisconceptionKo": "오줌에 포도당이 없는 이유를 '여과 불가'로 오해",
+      "explanationKo": "포도당은 분자 크기가 작아 사구체에서 보먼주머니로 정상적으로 여과됩니다. 다만 우리 몸에 필요한 영양소이므로 세뇨관을 지날 때 모세혈관으로 100% 재흡수되어 정상인의 오줌에서 검출되지 않을 뿐입니다.",
+      "relatedTab": "nephron"
+    },
+    {
+      "id": "quiz_3",
+      "number": 3,
+      "statementKo": "콩팥으로 들어가는 콩팥동맥보다 콩팥에서 나가는 콩팥정맥에 요소가 더 많다.",
+      "answer": "X",
+      "targetMisconceptionKo": "정맥에는 무조건 노폐물이 많다는 고정관념",
+      "explanationKo": "콩팥에서 여과와 분비를 거쳐 요소가 오줌으로 걸러져 나가기 때문에, 콩팥을 거친 뒤 심장으로 돌아가는 콩팥정맥은 콩팥동맥보다 요소 농도가 현저히 낮습니다.",
+      "relatedTab": "anatomy"
+    },
+    {
+      "id": "quiz_4",
+      "number": 4,
+      "statementKo": "단백질이 세포 호흡에 사용되면 독성이 강한 암모니아가 생성되며, 이는 간에서 요소로 바뀐다.",
+      "answer": "O",
+      "targetMisconceptionKo": "질소 노폐물 전환 기관(간 vs 콩팥) 구분",
+      "explanationKo": "단백질은 탄수화물·지방과 달리 질소(N)를 포함하고 있어 세포 호흡 후 독성이 강한 암모니아(NH₃)가 생깁니다. 암모니아는 간에서 독성이 약한 요소로 전환된 뒤 콩팥에서 오줌으로 배설됩니다.",
+      "relatedTab": "nutrients"
+    },
+    {
+      "id": "quiz_5",
+      "number": 5,
+      "statementKo": "정상인의 오줌에서 단백질이 검출되지 않는 이유는 세뇨관에서 100% 재흡수되기 때문이다.",
+      "answer": "X",
+      "targetMisconceptionKo": "단백질과 포도당의 미검출 원인 혼동",
+      "explanationKo": "단백질은 분자 크기가 커서 애초에 사구체에서 보먼주머니로 여과되지 않기 때문에 원뇨와 오줌 모두에 없습니다. 세뇨관에서 100% 재흡수되는 것은 포도당과 아미노산입니다.",
+      "relatedTab": "concentration"
+    },
+    {
+      "id": "quiz_6",
+      "number": 6,
+      "statementKo": "오줌의 요소 농도(2.0%)가 원뇨의 요소 농도(0.03%)보다 약 67배 높은 이유는 물의 약 99%가 재흡수되고 요소는 추가 분비되기 때문이다.",
+      "answer": "O",
+      "targetMisconceptionKo": "요소 농축 원리 이해",
+      "explanationKo": "원뇨 속 물의 약 99%가 세뇨관에서 모세혈관으로 재흡수되어 오줌의 부피가 크게 줄어드는 반면, 요소는 재흡수되지 않고 모세혈관에서 세뇨관으로 분비까지 일어나므로 농도가 약 67배 진해집니다.",
+      "relatedTab": "concentration"
+    },
+    {
+      "id": "quiz_7",
+      "number": 7,
+      "statementKo": "콩팥의 겉질에는 말피기소체가 주로 분포하고, 속질에는 세뇨관과 집합관이 뻗어 내려와 콩팥깔때기로 모인다.",
+      "answer": "O",
+      "targetMisconceptionKo": "콩팥 3층 구조와 네프론 배치 오해",
+      "explanationKo": "말피기소체(사구체+보먼주머니)는 콩팥의 바깥쪽 겉질에 주로 위치해 여과를 담당하고, 속질로 뻗은 세뇨관과 집합관에서 재흡수와 분비를 거쳐 만들어진 오줌이 콩팥깔때기로 모입니다.",
+      "relatedTab": "anatomy"
+    }
+  ]
+}
